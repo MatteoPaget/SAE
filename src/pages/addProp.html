@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ajout de bien</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<h1>Ajouter un bien</h1>
+
+<form id="addPropForm">
+    <label for="nom">Nom du bien :</label><br>
+    <input type="text" id="nom" name="nom" placeholder="Ex: Appartement Lyon 6" required><br><br>
+
+    <label for="adresse">Adresse :</label><br>
+    <input type="text" id="adresse" name="adresse" placeholder="Ex: 15 rue des Fleurs" required><br><br>
+
+    <label for="loyer">Loyer (€) :</label><br>
+    <input type="number" id="loyer" name="loyer" min="0" required><br><br>
+
+    <label for="type">Type de bien :</label><br>
+    <select id="type" name="type" required>
+        <option value="">--Choisir--</option>
+        <option value="Appartement">Appartement</option>
+        <option value="Maison">Maison</option>
+        <option value="Studio">Studio</option>
+        <option value="Autre">Autre</option>
+    </select><br><br>
+
+    <button type="submit">Ajouter le bien</button>
+</form>
+
+<p id="message"></p>
+
+<br>
+<button onclick="window.location.href='../../index.html'">Retour à l'accueil</button>
+
+<script src="../../dist/managers/addPropManager.js"></script>
+</body>
+</html>
